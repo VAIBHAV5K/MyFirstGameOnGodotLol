@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c1dllfx3qf6qb"]
+
+[ext_resource type="PackedScene" uid="uid://bgi0dc0sag8sp" path="res://assets/Models/chest_gold/chest_gold.glb" id="1_dpxry"]
+
+[node name="Chest" type="Node3D" unique_id=64882410]
+
+[node name="chest_gold2" parent="." unique_id=617530080 instance=ExtResource("1_dpxry")]

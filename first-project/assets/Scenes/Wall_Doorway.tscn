@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://32fgrtj860ai"]
+
+[ext_resource type="PackedScene" uid="uid://q66x2d4cumcc" path="res://assets/Models (2)/building/wall_doorway.glb" id="1_wnbio"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qjexr"]
+size = Vector3(1, 4.1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8msxb"]
+size = Vector3(3.8, 4.1, 1)
+
+[node name="StaticBody3D" type="StaticBody3D" unique_id=1411350577]
+
+[node name="wall_doorway2" parent="." unique_id=526393601 instance=ExtResource("1_wnbio")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1575160722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 1.9499999, 0)
+shape = SubResource("BoxShape3D_qjexr")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=548556917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 1.9499999, 0)
+shape = SubResource("BoxShape3D_qjexr")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=1737329085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9499998, 0)
+shape = SubResource("BoxShape3D_8msxb")

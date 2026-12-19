@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bai2otnoryj8k"]
+
+[ext_resource type="PackedScene" uid="uid://b61t64kpxnmih" path="res://assets/Models (2)/props/crates_stacked.glb" id="1_a823p"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vgsex"]
+size = Vector3(1.6, 1.2, 1.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qq2vi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2cgtb"]
+size = Vector3(1.5, 0.90000004, 1)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_qfjrk"]
+height = 0.77500004
+radius = 0.3
+
+[node name="StaticBody3D" type="StaticBody3D" unique_id=1162610684]
+
+[node name="crates_stacked2" parent="." unique_id=383256323 instance=ExtResource("1_a823p")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=797224744]
+transform = Transform3D(0.9848077, 0, 0.17364818, 0, 1, 0, -0.17364818, 0, 0.9848077, -0.20455767, 0.59999996, -0.45209447)
+shape = SubResource("BoxShape3D_vgsex")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=379833549]
+transform = Transform3D(0.99323833, 0, 0.11609294, 0, 1, 0, -0.11609294, 0, 0.99323833, 0.46, 0.5, 0.51)
+shape = SubResource("BoxShape3D_qq2vi")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=1353750621]
+transform = Transform3D(0.93969274, 0, -0.34202015, 0, 1, 0, 0.34202015, 0, 0.93969274, -0.22745013, 1.65, -0.36075836)
+shape = SubResource("BoxShape3D_2cgtb")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=446737246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41, 0.43749997, 0.58)
+shape = SubResource("CylinderShape3D_qfjrk")
