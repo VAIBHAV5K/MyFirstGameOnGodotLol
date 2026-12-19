@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://iwcmh1r5tsi7"]
+
+[ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://Addons/proto_controller/proto_controller.tscn" id="1_ig7tw"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_ig7tw"]
+sky_material = SubResource("ProceduralSkyMaterial_7dm0k")
+
+[sub_resource type="Environment" id="Environment_0xm2m"]
+background_mode = 2
+sky = SubResource("Sky_ig7tw")
+glow_enabled = true
+
+[node name="main" type="Node3D" unique_id=1919292570]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=416099417]
+environment = SubResource("Environment_0xm2m")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=802792508]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 23.4, 0)
+shadow_enabled = true
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=205050776]
+use_collision = true
+
+[node name="Floor" type="CSGBox3D" parent="CSGCombiner3D" unique_id=39878038]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79999995, -0.5, 1.7)
+use_collision = true
+size = Vector3(48.4, 1, 51.2)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1623329532]
+transform = Transform3D(1, 0, 0, 0, 2.1, 0, 0, 0, 1, -15.1, 2.4, -0.4499998)
+size = Vector3(1, 5.2000003, 34.5)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1592306887]
+transform = Transform3D(-4.371139e-08, -9.1793915e-08, -0.99999994, 4.371139e-08, 2.1, -4.3711385e-08, 1, -9.1793915e-08, -4.371138e-08, -0.20000029, 2.4000006, -17.850002)
+size = Vector3(1, 5.2000003, 30.9)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=413100948]
+transform = Transform3D(-1, 8.024878e-15, 8.742277e-08, -3.821371e-15, 2.1, -8.742277e-08, -8.742278e-08, -1.8358783e-07, -0.9999999, 14.799999, 2.3999982, -0.70000076)
+size = Vector3(1, 5.2000003, 34.9)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1566530930]
+transform = Transform3D(1.3113414e-07, 9.1793915e-08, 0.99999994, -4.3711385e-08, 2.1, -4.3711378e-08, -0.99999994, -9.179389e-08, 1.3113416e-07, -0.100001335, 2.4000015, 16.399998)
+size = Vector3(1, 5.2000003, 30.9)
+
+[node name="CSGSphere3D" type="CSGSphere3D" parent="CSGCombiner3D/CSGBox3D4" unique_id=1927542244]
+transform = Transform3D(7.3644964e-07, -6.0634346e-07, -5.6160007, 1.1689675e-07, 6.6054864, -1.1689673e-07, 5.6160007, -6.063434e-07, 7.364495e-07, 0.19999695, -1.142858, 0.6000015)
+operation = 2
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1286546939]
+transform = Transform3D(1, 0, 0, 0, 1.0499997, 0, 0, 0, 2.4999998, -6.6, 0.45000005, 10.700001)
+size = Vector3(1.5, 1.1, 4.3)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGCombiner3D" unique_id=280046820]
+transform = Transform3D(1, 0, 0, 0, 1.0499997, 0, 0, 0, 2.4999998, -8.099999, 1.5500001, 10.700001)
+size = Vector3(1.5, 1.1, 4.3)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="CSGCombiner3D" unique_id=343935544]
+transform = Transform3D(1, 0, 0, 0, 1.0499997, 0, 0, 0, 2.4999998, -9.599999, 2.65, 10.700001)
+size = Vector3(1.5, 1.1, 4.3)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1031298829]
+transform = Transform3D(1, 0, 0, 0, 1.05, 0, 0, 0, 2.5, -11.099999, 3.65, 10.700001)
+size = Vector3(1.5, 1.1, 4.3)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="CSGCombiner3D" unique_id=914362683]
+transform = Transform3D(1, 0, 0, 0, 1.0499997, 0, 0, 0, 2.4999998, -12.5, 4.85, 10.700001)
+size = Vector3(1.5, 1.1, 4.3)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="CSGCombiner3D" unique_id=29191750]
+transform = Transform3D(1, 0, 0, 0, 1.0499998, 0, 0, 0, 2.4999998, -14, 5.85, 10.700001)
+size = Vector3(1.5, 1.1, 4.3)
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=1139068950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 3.15, 3.7)
+radius = 1.3000001
+height = 8.3
+
+[node name="ProtoController" parent="." unique_id=175274998 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 19.9)
