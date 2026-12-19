@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cg1xbtceedtxf"]
+
+[ext_resource type="Texture2D" uid="uid://bqd6xjdg5c6j7" path="res://Models/chest_gold/chest_texture.png" id="1_dtii2"]
+
+[resource]
+albedo_color = Color(2.8507478, 2.839947, 2.6995337, 1)
+albedo_texture = ExtResource("1_dtii2")
+albedo_texture_force_srgb = true
+roughness = 0.0
+emission_energy_multiplier = 0.0
