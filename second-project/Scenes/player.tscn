@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bf283bwoq61lq"]
 
+[ext_resource type="Script" uid="uid://b0gsthkniohfx" path="res://Scripts/player.gd" id="1_cvnsp"]
 [ext_resource type="Texture2D" uid="uid://dbmilaw1ge6pa" path="res://Assets/sprites/knight.png" id="1_v0iea"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cvnsp"]
@@ -42,13 +43,14 @@ animations = [{
 radius = 6.0
 
 [node name="Player" type="CharacterBody2D" unique_id=862906854]
+script = ExtResource("1_cvnsp")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1770707364]
 position = Vector2(0, -12)
 sprite_frames = SubResource("SpriteFrames_x3wgy")
 animation = &"idle"
 autoplay = "idle"
-frame_progress = 0.58602905
+frame_progress = 0.99039036
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1731461922]
 position = Vector2(0, -6)
