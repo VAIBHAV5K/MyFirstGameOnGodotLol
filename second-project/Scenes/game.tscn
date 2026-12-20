@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dv8rwlmfsvcx5" path="res://Assets/sprites/world_tileset.png" id="1_qxrlw"]
 [ext_resource type="PackedScene" uid="uid://dl1wgje8sd66o" path="res://Scenes/platform.tscn" id="3_wrm1d"]
 [ext_resource type="PackedScene" uid="uid://c2n7ddjpclvxl" path="res://Scenes/Coin.tscn" id="4_3dryh"]
+[ext_resource type="PackedScene" uid="uid://dnxuqp0ldvnde" path="res://Scenes/killzone.tscn" id="5_wowpa"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vecuh"]
 texture = ExtResource("1_qxrlw")
@@ -207,6 +208,8 @@ _data = {
 &"RESET": SubResource("Animation_wowpa")
 }
 
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_rli2t"]
+
 [node name="Game" type="Node2D" unique_id=1123961388]
 
 [node name="TileMap" type="TileMap" parent="." unique_id=433358701]
@@ -220,6 +223,7 @@ position = Vector2(60, 43)
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=52342236]
 position = Vector2(0, -7)
 zoom = Vector2(4, 4)
+limit_bottom = 150
 position_smoothing_enabled = true
 
 [node name="Platform" parent="." unique_id=2136500451 instance=ExtResource("3_wrm1d")]
@@ -229,32 +233,40 @@ position = Vector2(641, -107)
 libraries/ = SubResource("AnimationLibrary_i6g32")
 autoplay = &"Move"
 
-[node name="Area2D" parent="." unique_id=1099073190 instance=ExtResource("4_3dryh")]
+[node name="Coins" type="Node2D" parent="." unique_id=774951129]
+
+[node name="Area2D" parent="Coins" unique_id=1099073190 instance=ExtResource("4_3dryh")]
 position = Vector2(231, 22)
 
-[node name="Area2D2" parent="." unique_id=1848823182 instance=ExtResource("4_3dryh")]
+[node name="Area2D2" parent="Coins" unique_id=1848823182 instance=ExtResource("4_3dryh")]
 position = Vector2(392, 40)
 
-[node name="Area2D4" parent="." unique_id=726858646 instance=ExtResource("4_3dryh")]
+[node name="Area2D4" parent="Coins" unique_id=726858646 instance=ExtResource("4_3dryh")]
 position = Vector2(296, -137)
 
-[node name="Area2D7" parent="." unique_id=625838373 instance=ExtResource("4_3dryh")]
+[node name="Area2D7" parent="Coins" unique_id=625838373 instance=ExtResource("4_3dryh")]
 position = Vector2(56, -116)
 
-[node name="Area2D6" parent="." unique_id=279107464 instance=ExtResource("4_3dryh")]
+[node name="Area2D6" parent="Coins" unique_id=279107464 instance=ExtResource("4_3dryh")]
 position = Vector2(328, -186)
 
-[node name="Area2D8" parent="." unique_id=398642723 instance=ExtResource("4_3dryh")]
+[node name="Area2D8" parent="Coins" unique_id=398642723 instance=ExtResource("4_3dryh")]
 position = Vector2(824, -119)
 
-[node name="Area2D9" parent="." unique_id=447112584 instance=ExtResource("4_3dryh")]
+[node name="Area2D9" parent="Coins" unique_id=447112584 instance=ExtResource("4_3dryh")]
 position = Vector2(856, -168)
 
-[node name="Area2D10" parent="." unique_id=225012123 instance=ExtResource("4_3dryh")]
+[node name="Area2D10" parent="Coins" unique_id=225012123 instance=ExtResource("4_3dryh")]
 position = Vector2(984, -73)
 
-[node name="Area2D5" parent="." unique_id=441412657 instance=ExtResource("4_3dryh")]
+[node name="Area2D5" parent="Coins" unique_id=441412657 instance=ExtResource("4_3dryh")]
 position = Vector2(519, -105)
 
-[node name="Area2D3" parent="." unique_id=261253403 instance=ExtResource("4_3dryh")]
+[node name="Area2D3" parent="Coins" unique_id=261253403 instance=ExtResource("4_3dryh")]
 position = Vector2(312, 8)
+
+[node name="Killzone" parent="." unique_id=1489317644 instance=ExtResource("5_wowpa")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=707511022]
+position = Vector2(213, 165)
+shape = SubResource("WorldBoundaryShape2D_rli2t")
