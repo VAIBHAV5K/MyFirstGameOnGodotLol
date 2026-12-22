@@ -2,11 +2,13 @@
 
 [ext_resource type="PackedScene" uid="uid://bf283bwoq61lq" path="res://Scenes/player.tscn" id="1_ebmjs"]
 [ext_resource type="Texture2D" uid="uid://dv8rwlmfsvcx5" path="res://Assets/sprites/world_tileset.png" id="1_qxrlw"]
+[ext_resource type="Script" uid="uid://lsmhkltx5hdt" path="res://Scripts/game_manager.gd" id="1_v158k"]
 [ext_resource type="PackedScene" uid="uid://c2xnm0jhb4d7i" path="res://Scenes/slime.tscn" id="3_i6g32"]
 [ext_resource type="PackedScene" uid="uid://dl1wgje8sd66o" path="res://Scenes/platform.tscn" id="3_wrm1d"]
 [ext_resource type="PackedScene" uid="uid://c2n7ddjpclvxl" path="res://Scenes/Coin.tscn" id="4_3dryh"]
 [ext_resource type="PackedScene" uid="uid://dnxuqp0ldvnde" path="res://Scenes/killzone.tscn" id="5_wowpa"]
 [ext_resource type="FontFile" uid="uid://y8fvs4beghv4" path="res://Assets/fonts/PixelOperator8.ttf" id="7_1l0tm"]
+[ext_resource type="FontFile" uid="uid://bbr8k0gqoy16l" path="res://Assets/fonts/PixelOperator8-Bold.ttf" id="8_v158k"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vecuh"]
 texture = ExtResource("1_qxrlw")
@@ -240,6 +242,21 @@ _data = {
 
 [node name="Game" type="Node2D" unique_id=1123961388]
 
+[node name="GameManager" type="Node" parent="." unique_id=1320635532]
+unique_name_in_owner = true
+script = ExtResource("1_v158k")
+
+[node name="ScoreLabel" type="Label" parent="GameManager" unique_id=1686705653]
+texture_filter = 1
+offset_left = 1283.0
+offset_top = -145.0
+offset_right = 1491.0
+offset_bottom = -117.0
+theme_override_fonts/font = ExtResource("8_v158k")
+theme_override_font_sizes/font_size = 8
+text = "You Collected X Coins!!!"
+horizontal_alignment = 1
+
 [node name="TileMap" type="TileMap" parent="." unique_id=433358701]
 tile_set = SubResource("TileSet_dprin")
 format = 2
@@ -333,18 +350,20 @@ shape = SubResource("WorldBoundaryShape2D_rli2t")
 [node name="Slime" parent="." unique_id=1297541789 instance=ExtResource("3_i6g32")]
 position = Vector2(856, -96)
 
-[node name="Label" type="Label" parent="." unique_id=1419659109]
+[node name="Labels" type="Node2D" parent="." unique_id=1427544879]
+
+[node name="Label" type="Label" parent="Labels" unique_id=1419659109]
 texture_filter = 1
 offset_left = 14.0
 offset_top = -24.0
-offset_right = 109.0
-offset_bottom = 6.0
+offset_right = 122.0
+offset_bottom = -2.0
 theme_override_fonts/font = ExtResource("7_1l0tm")
 theme_override_font_sizes/font_size = 8
-text = "A     Space     D
-<-        ⬆        -> "
+text = "A     Space to     D
+<-      Jump       -> "
 
-[node name="Label2" type="Label" parent="." unique_id=878173419]
+[node name="Label2" type="Label" parent="Labels" unique_id=878173419]
 texture_filter = 1
 offset_left = 516.0
 offset_top = 132.0
@@ -356,7 +375,7 @@ text = "It could get pretty
 Hot in here."
 horizontal_alignment = 1
 
-[node name="Label3" type="Label" parent="." unique_id=1611442990]
+[node name="Label3" type="Label" parent="Labels" unique_id=1611442990]
 texture_filter = 1
 offset_left = 648.0
 offset_top = -94.0
@@ -368,7 +387,18 @@ text = "Do you think you
 missed something?"
 horizontal_alignment = 1
 
-[node name="Label4" type="Label" parent="." unique_id=1768401155]
+[node name="Label5" type="Label" parent="Labels" unique_id=1852460517]
+texture_filter = 1
+offset_left = 1322.0
+offset_top = -160.0
+offset_right = 1452.0
+offset_bottom = -146.0
+theme_override_fonts/font = ExtResource("7_1l0tm")
+theme_override_font_sizes/font_size = 8
+text = "Great Job!!!"
+horizontal_alignment = 1
+
+[node name="Label4" type="Label" parent="Labels" unique_id=1768401155]
 texture_filter = 1
 offset_left = -83.0
 offset_top = 52.0
