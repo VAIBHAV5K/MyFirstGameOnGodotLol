@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://dl1wgje8sd66o" path="res://Scenes/platform.tscn" id="3_wrm1d"]
 [ext_resource type="PackedScene" uid="uid://c2n7ddjpclvxl" path="res://Scenes/Coin.tscn" id="4_3dryh"]
 [ext_resource type="PackedScene" uid="uid://dnxuqp0ldvnde" path="res://Scenes/killzone.tscn" id="5_wowpa"]
+[ext_resource type="FontFile" uid="uid://y8fvs4beghv4" path="res://Assets/fonts/PixelOperator8.ttf" id="7_1l0tm"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vecuh"]
 texture = ExtResource("1_qxrlw")
@@ -331,3 +332,48 @@ shape = SubResource("WorldBoundaryShape2D_rli2t")
 
 [node name="Slime" parent="." unique_id=1297541789 instance=ExtResource("3_i6g32")]
 position = Vector2(856, -96)
+
+[node name="Label" type="Label" parent="." unique_id=1419659109]
+texture_filter = 1
+offset_left = 14.0
+offset_top = -24.0
+offset_right = 109.0
+offset_bottom = 6.0
+theme_override_fonts/font = ExtResource("7_1l0tm")
+theme_override_font_sizes/font_size = 8
+text = "A     Space     D
+<-        ⬆        -> "
+
+[node name="Label2" type="Label" parent="." unique_id=878173419]
+texture_filter = 1
+offset_left = 516.0
+offset_top = 132.0
+offset_right = 646.0
+offset_bottom = 162.0
+theme_override_fonts/font = ExtResource("7_1l0tm")
+theme_override_font_sizes/font_size = 8
+text = "It could get pretty
+Hot in here."
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=1611442990]
+texture_filter = 1
+offset_left = 648.0
+offset_top = -94.0
+offset_right = 778.0
+offset_bottom = -64.0
+theme_override_fonts/font = ExtResource("7_1l0tm")
+theme_override_font_sizes/font_size = 8
+text = "Do you think you
+missed something?"
+horizontal_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=1768401155]
+texture_filter = 1
+offset_left = -83.0
+offset_top = 52.0
+offset_bottom = 82.0
+theme_override_fonts/font = ExtResource("7_1l0tm")
+theme_override_font_sizes/font_size = 8
+text = "Don't Fall Off"
+horizontal_alignment = 1
